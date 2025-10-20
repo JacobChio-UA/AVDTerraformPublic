@@ -75,5 +75,5 @@ variable "rsgId" {
 }
 variable "roleid"{
   type = string
-  description = full ruleid path in azure, not just the guid, but the entire path. Should have multiple slashes.
+  description = "full ruleid path in azure, not just the guid, but the entire path. Should have multiple slashes."
 }

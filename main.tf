@@ -55,4 +55,5 @@ module "ua-avd" {
   ]
   #reference to the id of the resource group
   rsgId = azurerm_resource_group.RSG.id
+  roleid = ""
 }
